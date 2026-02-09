@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devi ❤️</title>
+
+<style>
+body{
+    margin:0;
+    background:black;
+    overflow:hidden;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+    opacity:0;
+    animation:show 12s infinite;
+}
+
+.slide img{
+    max-width:90%;
+    max-height:70%;
+    border-radius:20px;
+}
+
+#s1{animation-delay:0s;}
+#s2{animation-delay:4s;}
+#s3{animation-delay:8s;}
+
+@keyframes show{
+    0%{opacity:0;}
+    10%{opacity:1;}
+    30%{opacity:1;}
+    40%{opacity:0;}
+    100%{opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="slide" id="s1">
+<h1>Happy Valentine’s Day ❤️</h1>
+<h2>My Dear Devi</h2>
+</div>
+
+<div class="slide" id="s2">
+<img src="love.jpeg">
+<p>From holding hands in the waves 🌊</p>
+</div>
+
+<div class="slide" id="s3">
+<img src="wifyy.jpeg">
+<p>
+To holding each other forever 💕<br>
+I love you always.
+</p>
+</div>
+
+</body>
+</html>
